@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Trimivi Tour & Travel</title>
+  <meta name="description" content="Get in touch with Trimivi Tour and Travel. We'd love to help you plan your dream vacation.">
+  <link rel="canonical" href="https://trimivi.vercel.app/contact.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:{DEFAULT:'#FF7A30',dark:'#E56520',light:'#FFF0E6'},navy:{DEFAULT:'#0F172A',light:'#1E293B'}},fontFamily:{display:['Playfair Display','serif'],heading:['Poppins','sans-serif'],body:['Inter','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/mobile.css" media="screen">
+</head>
+<body class="font-body">
+  <div id="page-loader"><div class="loader-spinner"></div></div>
+
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="logo"><span class="logo-icon">✈️</span><span>Trim<span class="logo-accent">ivi</span></span></a><div class="nav-links font-heading"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html" class="active">Contact</a></div><div class="nav-right"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle"><i class="fas fa-moon"></i></button><button class="hamburger"><span></span><span></span><span></span></button></div></div></nav>
+  <div class="mobile-menu"><div class="mobile-menu-inner"><div class="mobile-nav-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html" class="active">Contact</a></div><div class="mobile-menu-controls"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></div></div></div>
+
+  <section class="page-header">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1522199710521-72d69614c702?w=1920&h=600&fit=crop" alt="Contact"></div>
+    <div class="content">
+      <h1 data-i18n="contact.hero_title">Get in Touch</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="separator">/</span><span>Contact</span></div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-12" data-aos="fade-up">
+        <span class="section-label" style="color:var(--primary);font-style:italic">— Get in Touch</span>
+        <h2 class="font-display text-3xl lg:text-4xl font-bold mt-2" data-i18n="contact.title">Start Your Travel Story With Us</h2>
+        <p class="mt-4 max-w-2xl mx-auto" style="color:var(--text-secondary)" data-i18n="contact.subtitle">Have questions about our tours? Want to customize a package? We'd love to hear from you.</p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2" data-aos="fade-right">
+          <form class="contact-form" action="https://formspree.io/f/placeholder" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label data-i18n="contact.name">Your Name</label>
+                <input type="text" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label data-i18n="contact.phone">Your Phone</label>
+                <input type="tel" name="phone" placeholder="+1 234 567 8900">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label data-i18n="contact.email">Your Email</label>
+                <input type="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label data-i18n="contact.subject">Subject</label>
+                <input type="text" name="subject" placeholder="Tour Inquiry">
+              </div>
+            </div>
+            <div class="form-group">
+              <label data-i18n="contact.message">Your Message</label>
+              <textarea name="message" rows="6" placeholder="Tell us about your dream trip..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary w-full justify-center" data-i18n="contact.submit">Send Message</button>
+          </form>
+        </div>
+
+        <div data-aos="fade-left">
+          <div class="booking-form-card mb-6">
+            <h4 class="font-heading font-bold text-lg mb-4" data-i18n="contact.address_title">Visit Our Office</h4>
+            <div class="space-y-4 text-sm" style="color:var(--text-secondary)">
+              <div class="flex items-start gap-3"><i class="fas fa-map-marker-alt text-primary mt-1"></i><span>Jakarta, Indonesia</span></div>
+              <div class="flex items-start gap-3"><i class="fas fa-envelope text-primary mt-1"></i><span>hello@trimivi.com</span></div>
+              <div class="flex items-start gap-3"><i class="fas fa-phone text-primary mt-1"></i><span>+62 812-3456-7890</span></div>
+              <div class="flex items-start gap-3"><i class="fas fa-clock text-primary mt-1"></i><div><strong>Working Hours</strong><br>Mon - Fri: 09:00 - 18:00<br>Sat: 09:00 - 14:00</div></div>
+            </div>
+          </div>
+
+          <!-- Map -->
+          <div class="rounded-2xl overflow-hidden shadow-lg" style="height:300px">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253840.65295258677!2d106.6894293561646!3d-6.229386793124393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta%2C%20Indonesia!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="300" style="border:0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="max-w-7xl mx-auto px-6"><div class="footer-bottom"><p>© 2025 Trimivi Tour and Travel. All rights reserved.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div></div></footer>
+
+  <button class="wa-fab"><span class="pulse-ring"></span><i class="fab fa-whatsapp"></i></button><div class="wa-popup"><div class="wa-header"><h4>WhatsApp</h4><button class="wa-close">&times;</button></div><div class="wa-body"><div class="wa-agent"><div class="agent-avatar">💬</div><div><div class="agent-name">Trimivi Support</div><div class="agent-status">Online</div></div></div><div class="wa-message">Hello 👋</div><button class="wa-chat-btn">Chat with Us</button></div></div>
+  <button class="ig-fab"><i class="fab fa-instagram"></i></button><div class="ig-popup"><div class="ig-header"><h4>@trimivi.travel</h4><button class="ig-close">&times;</button></div><div class="ig-grid"></div><button class="ig-follow">Follow @trimivi.travel</button></div>
+  <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/popup.js"></script>
+</body>
+</html>

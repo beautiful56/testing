@@ -1,0 +1,64 @@
+{
+  "faq": [
+    {
+      "id": 1,
+      "category": "General",
+      "question": "Why choose Trimivi for your trip?",
+      "answer": "Trimivi offers premium travel experiences with certified guides, 24/7 support, and carefully curated itineraries. We have helped over 27,000 happy travelers explore the world with confidence and comfort."
+    },
+    {
+      "id": 2,
+      "category": "General",
+      "question": "How do we provide services for you?",
+      "answer": "From the moment you contact us, our dedicated travel consultants work with you to design the perfect itinerary. We handle all logistics including accommodation, transportation, tours, and activities so you can focus on enjoying your trip."
+    },
+    {
+      "id": 3,
+      "category": "Booking",
+      "question": "Can I customize my travel package?",
+      "answer": "Absolutely! All our travel packages are fully customizable. You can modify destinations, duration, accommodation level, and activities to match your preferences and budget. Our team will work with you to create your dream itinerary."
+    },
+    {
+      "id": 4,
+      "category": "General",
+      "question": "How are we affordable than others?",
+      "answer": "We have established strong partnerships with hotels, airlines, and local service providers worldwide. This allows us to offer competitive prices without compromising on quality. Plus, our transparent pricing means no hidden fees."
+    },
+    {
+      "id": 5,
+      "category": "Payment",
+      "question": "What payment methods do you accept?",
+      "answer": "We accept various payment methods including credit/debit cards (Visa, Mastercard), bank transfers, PayPal, and selected digital wallets. A deposit is required to confirm your booking, with the balance due before departure."
+    },
+    {
+      "id": 6,
+      "category": "Booking",
+      "question": "What is the cancellation policy?",
+      "answer": "Our cancellation policy varies by package. Generally, cancellations made 30+ days before departure receive a full refund minus a small processing fee. Cancellations within 30 days may incur additional charges. We strongly recommend travel insurance."
+    },
+    {
+      "id": 7,
+      "category": "Travel",
+      "question": "Do I need travel insurance?",
+      "answer": "While not mandatory, we highly recommend comprehensive travel insurance for all trips. It protects you against unexpected cancellations, medical emergencies, lost luggage, and other unforeseen circumstances."
+    },
+    {
+      "id": 8,
+      "category": "Travel",
+      "question": "What should I pack for my trip?",
+      "answer": "Packing requirements vary by destination and season. Upon booking, we provide a detailed packing list specific to your tour. As a general rule, we recommend comfortable walking shoes, weather-appropriate clothing, and essential travel documents."
+    },
+    {
+      "id": 9,
+      "category": "Payment",
+      "question": "Is there a group discount?",
+      "answer": "Yes! We offer attractive group discounts for bookings of 6 or more travelers. Contact our team for a custom quote based on your group size and chosen itinerary."
+    },
+    {
+      "id": 10,
+      "category": "Booking",
+      "question": "How far in advance should I book?",
+      "answer": "We recommend booking at least 4-6 weeks in advance for the best availability and rates. For peak season travel or special events, booking 2-3 months ahead is advisable."
+    }
+  ]
+}

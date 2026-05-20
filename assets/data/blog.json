@@ -1,0 +1,82 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "slug": "future-of-travel-trends",
+      "title": "The Future of Travel: Must-Know Trends for the Next Decade",
+      "excerpt": "From AI-powered trip planning to sustainable tourism, discover the trends that will shape how we explore the world in the coming years.",
+      "content": "<p>The travel industry is evolving at an unprecedented pace. As we look ahead, several key trends are reshaping how we plan, experience, and remember our journeys.</p><h3>1. AI-Powered Travel Planning</h3><p>Artificial intelligence is revolutionizing trip planning. From personalized itinerary suggestions to real-time language translation, AI is making travel more accessible and enjoyable than ever before.</p><h3>2. Sustainable Tourism</h3><p>Travelers are increasingly conscious of their environmental impact. Eco-friendly accommodations, carbon offset programs, and community-based tourism are no longer niche — they're becoming the standard.</p><h3>3. Experiential Travel</h3><p>Gone are the days of rushing from one tourist spot to another. Modern travelers seek immersive experiences — cooking classes with locals, artisan workshops, and cultural exchanges that create lasting connections.</p><h3>4. Wellness Travel</h3><p>The wellness tourism sector is booming. From digital detox retreats to yoga and meditation getaways, travelers are prioritizing their mental and physical health during their vacations.</p><h3>5. Bleisure Travel</h3><p>The blend of business and leisure travel continues to grow. Remote work has enabled professionals to extend business trips into personal vacations, creating new opportunities for exploration.</p>",
+      "category": "Trends",
+      "tags": ["travel trends", "future", "sustainability", "AI", "wellness"],
+      "author": "Trimivi Editorial",
+      "date": "2025-03-22",
+      "read_time": 8,
+      "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=500&fit=crop"
+    },
+    {
+      "id": 2,
+      "slug": "underrated-destinations",
+      "title": "Underrated Destinations You Must Visit Before They Get Too Popular",
+      "excerpt": "Skip the crowds and discover hidden gems that offer authentic experiences, stunning scenery, and incredible value for money.",
+      "content": "<p>While everyone flocks to the usual hotspots, some of the world's most incredible destinations remain refreshingly uncrowded. Here are our top picks for underrated destinations that deserve your attention.</p><h3>1. Uzbekistan</h3><p>The Silk Road gem boasts stunning Islamic architecture, warm hospitality, and a rich cultural heritage that rivals more famous Central Asian destinations. Samarkand's Registan Square will leave you speechless.</p><h3>2. Albania</h3><p>With pristine beaches along the Albanian Riviera, rugged mountains, and ancient ruins, Albania offers Mediterranean beauty at a fraction of the cost of its neighbors.</p><h3>3. Colombia</h3><p>Colombia has transformed into one of South America's most exciting destinations. From Cartagena's colorful streets to the coffee region's lush landscapes, there's something for every traveler.</p><h3>4. Oman</h3><p>Often overlooked in favor of Dubai, Oman offers authentic Arabian culture, dramatic desert landscapes, and stunning coastline without the crowds.</p><h3>5. Slovenia</h3><p>This small European nation packs a mighty punch with Alpine scenery, emerald rivers, charming towns, and some of the continent's best food and wine.</p>",
+      "category": "Destinations",
+      "tags": ["hidden gems", "budget travel", "adventure", "off the beaten path"],
+      "author": "Trimivi Editorial",
+      "date": "2025-03-15",
+      "read_time": 6,
+      "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&h=500&fit=crop"
+    },
+    {
+      "id": 3,
+      "slug": "solo-travel-southeast-asia",
+      "title": "10 Tips for Solo Travelers Exploring Southeast Asia",
+      "excerpt": "Everything you need to know to plan a safe, enjoyable, and budget-friendly solo adventure through Southeast Asia.",
+      "content": "<p>Southeast Asia is one of the best regions for solo travel — it's affordable, diverse, and incredibly welcoming. Here are our top tips to make the most of your adventure.</p><h3>1. Start in Thailand</h3><p>Thailand is the perfect gateway to Southeast Asia. Excellent tourist infrastructure, friendly locals, and well-trodden backpacker routes make it easy to ease into solo travel.</p><h3>2. Pack Light</h3><p>A 40L backpack is all you need. You can buy almost everything you need in Southeast Asia, often at a fraction of the price back home.</p><h3>3. Stay in Social Accommodations</h3><p>Hostels and guesthouses are the best way to meet fellow travelers. Look for places with common areas and organized activities.</p><h3>4. Eat Local</h3><p>Street food in Southeast Asia is not just safe — it's incredible. Follow the locals and eat where the crowds are for the best and cheapest meals.</p><h3>5. Use Ride-Hailing Apps</h3><p>Grab is the go-to app for transportation across Southeast Asia. It's safe, affordable, and eliminates the need to negotiate fares.</p><h3>6. Get Travel Insurance</h3><p>Never skip travel insurance. It's a small price to pay for peace of mind. World Nomads and SafetyWing are popular options for long-term travelers.</p>",
+      "category": "Tips",
+      "tags": ["solo travel", "Southeast Asia", "budget", "tips", "backpacking"],
+      "author": "Trimivi Editorial",
+      "date": "2025-03-08",
+      "read_time": 7,
+      "image": "https://images.unsplash.com/photo-1528181304800-259b08848526?w=800&h=500&fit=crop"
+    },
+    {
+      "id": 4,
+      "slug": "best-photography-spots",
+      "title": "The 15 Best Photography Spots Around the World",
+      "excerpt": "From the Northern Lights in Iceland to cherry blossoms in Japan, these are the most photogenic destinations on Earth.",
+      "content": "<p>For photography enthusiasts, travel is the ultimate opportunity to capture stunning images. Here are the world's most photogenic destinations that should be on every photographer's bucket list.</p><h3>1. Santorini, Greece</h3><p>The iconic white and blue architecture against the deep Aegean blue creates a photographer's paradise, especially at sunset.</p><h3>2. Iceland</h3><p>From the Northern Lights to dramatic waterfalls and black sand beaches, Iceland is nature's photography studio.</p><h3>3. Kyoto, Japan</h3><p>Ancient temples, bamboo forests, and seasonal beauty make Kyoto endlessly photogenic throughout the year.</p>",
+      "category": "Photography",
+      "tags": ["photography", "destinations", "nature", "landscapes"],
+      "author": "Trimivi Editorial",
+      "date": "2025-02-28",
+      "read_time": 5,
+      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&h=500&fit=crop"
+    },
+    {
+      "id": 5,
+      "slug": "travel-with-kids-guide",
+      "title": "The Complete Guide to Traveling with Kids",
+      "excerpt": "Make family travel stress-free with our comprehensive guide covering planning, packing, and keeping kids entertained on the road.",
+      "content": "<p>Traveling with children can be one of the most rewarding experiences for a family. With the right preparation, you can create memories that will last a lifetime.</p><h3>Planning Your Trip</h3><p>Choose family-friendly destinations with activities suitable for all ages. Consider shorter travel times and destinations with good healthcare facilities.</p><h3>Packing Essentials</h3><p>Pack a dedicated kids bag with snacks, entertainment, comfort items, and a change of clothes accessible during travel.</p>",
+      "category": "Family",
+      "tags": ["family travel", "kids", "planning", "tips"],
+      "author": "Trimivi Editorial",
+      "date": "2025-02-15",
+      "read_time": 6,
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&h=500&fit=crop"
+    },
+    {
+      "id": 6,
+      "slug": "luxury-budget-travel",
+      "title": "How to Travel in Luxury on a Budget",
+      "excerpt": "Discover insider secrets to enjoying five-star experiences without the five-star price tag.",
+      "content": "<p>Luxury travel doesn't have to mean luxury prices. With smart planning and insider knowledge, you can enjoy premium experiences at a fraction of the cost.</p><h3>Travel Off-Season</h3><p>Luxury hotels and resorts often drop their rates significantly during shoulder seasons while maintaining the same level of service.</p><h3>Use Points & Miles</h3><p>Strategic use of travel credit cards and loyalty programs can unlock business class flights and premium hotel stays.</p>",
+      "category": "Budget",
+      "tags": ["luxury travel", "budget", "tips", "hacks"],
+      "author": "Trimivi Editorial",
+      "date": "2025-02-01",
+      "read_time": 5,
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&h=500&fit=crop"
+    }
+  ]
+}

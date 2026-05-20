@@ -1,0 +1,58 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "country": "United States",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face",
+      "rating": 5,
+      "text": "Trimivi made our dream vacation to Thailand absolutely perfect! Every detail was thoughtfully planned, from the temple tours to the beach resort. The guide was knowledgeable and friendly. We couldn't have asked for a better experience!",
+      "tour": "Thailand Temples & Beach Getaway"
+    },
+    {
+      "id": 2,
+      "name": "Hans Müller",
+      "country": "Germany",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face",
+      "rating": 5,
+      "text": "The Swiss Alps tour exceeded all our expectations. The Glacier Express journey was breathtaking, and our guide knew every hidden gem along the way. Trimivi's attention to detail is truly world-class. Highly recommend!",
+      "tour": "Swiss Alps & Scenic Train Journey"
+    },
+    {
+      "id": 3,
+      "name": "Lisa Chen",
+      "country": "Singapore",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face",
+      "rating": 5,
+      "text": "From the Pyramids to the Nile cruise, everything was seamlessly organized. The Egyptologist guide brought ancient history to life in the most engaging way. This was a once-in-a-lifetime experience thanks to Trimivi!",
+      "tour": "Egypt Pyramids & Nile Cruise Tour"
+    },
+    {
+      "id": 4,
+      "name": "James Williams",
+      "country": "Australia",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face",
+      "rating": 5,
+      "text": "We booked the NYC & Vegas tour for our anniversary and it was incredible! The Broadway show, Grand Canyon day trip, and Strip nightlife were all perfectly arranged. Trimivi made it stress-free and memorable.",
+      "tour": "New York & Las Vegas City Escape"
+    },
+    {
+      "id": 5,
+      "name": "Marie Dupont",
+      "country": "France",
+      "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&h=100&fit=crop&crop=face",
+      "rating": 5,
+      "text": "Iceland was on my bucket list for years, and Trimivi made it even better than I imagined. Seeing the Northern Lights from the hot spring was magical. The glacier hiking was an adventure I'll never forget!",
+      "tour": "Iceland Northern Lights Discovery"
+    },
+    {
+      "id": 6,
+      "name": "Takeshi Yamamoto",
+      "country": "Japan",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face",
+      "rating": 5,
+      "text": "The Australia tour was fantastic — from snorkeling the Great Barrier Reef to watching the sunset at Uluru. Every day was a new adventure. The naturalist guide was passionate and incredibly knowledgeable. Thank you, Trimivi!",
+      "tour": "Australia Wildlife & Reef Adventure"
+    }
+  ]
+}

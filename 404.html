@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | Trimivi Tour & Travel</title>
+  <meta name="description" content="The page you're looking for doesn't exist.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:{DEFAULT:'#FF7A30',dark:'#E56520',light:'#FFF0E6'},navy:{DEFAULT:'#0F172A',light:'#1E293B'}},fontFamily:{display:['Playfair Display','serif'],heading:['Poppins','sans-serif'],body:['Inter','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/mobile.css" media="screen">
+</head>
+<body class="font-body">
+
+  <nav class="navbar scrolled">
+    <div class="nav-container">
+      <a href="index.html" class="logo"><span class="logo-icon">✈️</span><span>Trim<span class="logo-accent">ivi</span></span></a>
+      <div class="nav-right">
+        <button class="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-404">
+    <div>
+      <div class="error-code">404</div>
+      <h2 class="font-heading text-2xl mb-4">Page Not Found</h2>
+      <p>The page you're looking for doesn't exist or has been moved. Let us help you find your way back!</p>
+
+      <div class="max-w-md mx-auto mt-8 mb-8">
+        <div class="relative">
+          <input type="text" placeholder="Search our website..." class="w-full pl-5 pr-14 py-4 rounded-full border-2 outline-none text-base focus:border-primary" style="border-color:var(--border)">
+          <button class="absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center"><i class="fas fa-search"></i></button>
+        </div>
+      </div>
+
+      <a href="index.html" class="btn-primary">
+        <i class="fas fa-home"></i> Back to Home
+      </a>
+
+      <div class="flex flex-wrap justify-center gap-4 mt-8">
+        <a href="tours.html" class="text-sm font-medium hover:text-primary" style="color:var(--text-secondary)">Tour Packages</a>
+        <a href="destinations.html" class="text-sm font-medium hover:text-primary" style="color:var(--text-secondary)">Destinations</a>
+        <a href="contact.html" class="text-sm font-medium hover:text-primary" style="color:var(--text-secondary)">Contact Us</a>
+        <a href="blog.html" class="text-sm font-medium hover:text-primary" style="color:var(--text-secondary)">Blog</a>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

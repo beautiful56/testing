@@ -1,0 +1,136 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Bali",
+      "country": "Indonesia",
+      "price": 299,
+      "currency": "$",
+      "rating": 4.9,
+      "region": "Asia",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&h=800&fit=crop",
+      "description": "Tropical paradise with ancient temples, rice terraces, and vibrant culture."
+    },
+    {
+      "id": 2,
+      "name": "Paris",
+      "country": "France",
+      "price": 599,
+      "currency": "$",
+      "rating": 4.8,
+      "region": "Europe",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&h=800&fit=crop",
+      "description": "The City of Light offers world-class art, cuisine, and romance."
+    },
+    {
+      "id": 3,
+      "name": "Bangkok",
+      "country": "Thailand",
+      "price": 249,
+      "currency": "$",
+      "rating": 4.7,
+      "region": "Asia",
+      "image": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=600&h=800&fit=crop",
+      "description": "Vibrant street life, ornate temples, and incredible street food."
+    },
+    {
+      "id": 4,
+      "name": "Swiss Alps",
+      "country": "Switzerland",
+      "price": 799,
+      "currency": "$",
+      "rating": 4.9,
+      "region": "Europe",
+      "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&h=800&fit=crop",
+      "description": "Majestic mountain scenery, pristine lakes, and charming alpine villages."
+    },
+    {
+      "id": 5,
+      "name": "New York",
+      "country": "USA",
+      "price": 549,
+      "currency": "$",
+      "rating": 4.8,
+      "region": "America",
+      "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&h=800&fit=crop",
+      "description": "The city that never sleeps — iconic skyline, Broadway, and endless energy."
+    },
+    {
+      "id": 6,
+      "name": "Tokyo",
+      "country": "Japan",
+      "price": 449,
+      "currency": "$",
+      "rating": 4.8,
+      "region": "Asia",
+      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&h=800&fit=crop",
+      "description": "Where ancient traditions meet futuristic innovation and culinary excellence."
+    },
+    {
+      "id": 7,
+      "name": "Sydney",
+      "country": "Australia",
+      "price": 499,
+      "currency": "$",
+      "rating": 4.7,
+      "region": "Oceania",
+      "image": "https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?w=600&h=800&fit=crop",
+      "description": "Iconic harbor, stunning beaches, and the legendary Opera House."
+    },
+    {
+      "id": 8,
+      "name": "Rome",
+      "country": "Italy",
+      "price": 549,
+      "currency": "$",
+      "rating": 4.8,
+      "region": "Europe",
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&h=800&fit=crop",
+      "description": "The Eternal City — ancient ruins, Vatican treasures, and Italian cuisine."
+    },
+    {
+      "id": 9,
+      "name": "Cancún",
+      "country": "Mexico",
+      "price": 349,
+      "currency": "$",
+      "rating": 4.6,
+      "region": "America",
+      "image": "https://images.unsplash.com/photo-1510097467424-192d713fd8b2?w=600&h=800&fit=crop",
+      "description": "Crystal-clear Caribbean waters, Mayan ruins, and vibrant nightlife."
+    },
+    {
+      "id": 10,
+      "name": "Cape Town",
+      "country": "South Africa",
+      "price": 599,
+      "currency": "$",
+      "rating": 4.7,
+      "region": "Africa",
+      "image": "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?w=600&h=800&fit=crop",
+      "description": "Stunning Table Mountain, vibrant culture, and incredible wildlife encounters."
+    },
+    {
+      "id": 11,
+      "name": "Dubai",
+      "country": "UAE",
+      "price": 449,
+      "currency": "$",
+      "rating": 4.8,
+      "region": "Asia",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&h=800&fit=crop",
+      "description": "Ultra-modern architecture, luxury shopping, and desert adventures."
+    },
+    {
+      "id": 12,
+      "name": "Queenstown",
+      "country": "New Zealand",
+      "price": 699,
+      "currency": "$",
+      "rating": 4.9,
+      "region": "Oceania",
+      "image": "https://images.unsplash.com/photo-1469521669194-babb45599def?w=600&h=800&fit=crop",
+      "description": "Adventure capital surrounded by majestic mountains and pristine lakes."
+    }
+  ]
+}

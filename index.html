@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FF7A30">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title data-i18n-title="nav.home">Trimivi Tour & Travel — Explore The World | Premium Travel Agency</title>
+  <meta name="description" content="Trimivi Tour and Travel — Premium travel agency offering curated tour packages to 50+ destinations worldwide. Book your dream vacation today!">
+  <meta name="keywords" content="travel agency, tour packages, vacation, trimivi, premium travel, destinations">
+  <meta name="author" content="Trimivi Tour and Travel">
+  <link rel="canonical" href="https://trimivi.vercel.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Trimivi Tour & Travel — Explore The World">
+  <meta property="og:description" content="Premium travel agency offering curated tour packages to 50+ destinations worldwide.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&h=630&fit=crop">
+  <meta property="og:url" content="https://trimivi.vercel.app">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trimivi Tour & Travel">
+  <meta name="twitter:image" content="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&h=630&fit=crop">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: { DEFAULT: '#FF7A30', dark: '#E56520', light: '#FFF0E6' },
+            navy: { DEFAULT: '#0F172A', light: '#1E293B' }
+          },
+          fontFamily: {
+            display: ['Playfair Display', 'serif'],
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- AOS.js -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Swiper.js -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
+  <!-- Flatpickr -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/mobile.css" media="screen">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelAgency",
+    "name": "Trimivi Tour and Travel",
+    "url": "https://trimivi.vercel.app",
+    "logo": "https://trimivi.vercel.app/assets/images/logo.png",
+    "telephone": "+62812-3456-7890",
+    "email": "hello@trimivi.com",
+    "address": { "@type": "PostalAddress", "addressCountry": "ID" },
+    "sameAs": ["https://instagram.com/trimivi.travel"]
+  }
+  </script>
+</head>
+<body class="font-body">
+
+  <!-- Page Loader -->
+  <div id="page-loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✈️</span>
+        <span>Trim<span class="logo-accent">ivi</span></span>
+      </a>
+
+      <div class="nav-links font-heading">
+        <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+        <div class="dropdown">
+          <a href="tours.html" data-i18n="nav.tours">Tour List <i class="fas fa-chevron-down text-xs ml-1"></i></a>
+          <div class="dropdown-menu">
+            <a href="tours.html">All Packages</a>
+            <a href="tours.html?cat=asia">Asia Tours</a>
+            <a href="tours.html?cat=europe">Europe Tours</a>
+            <a href="tours.html?cat=america">America Tours</a>
+          </div>
+        </div>
+        <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+
+      <div class="nav-right">
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+          <button class="lang-switcher-btn">
+            <span class="lang-flag">🇬🇧</span>
+            <span class="lang-text">EN</span>
+            <i class="fas fa-chevron-down text-xs"></i>
+          </button>
+          <div class="lang-switcher-dropdown">
+            <button class="lang-option" data-lang="en">🇬🇧 English</button>
+            <button class="lang-option" data-lang="id">🇮🇩 Bahasa</button>
+            <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
+          </div>
+        </div>
+
+        <!-- Dark Mode -->
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <!-- Hamburger -->
+        <button class="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <div class="mobile-menu-inner">
+      <div class="mobile-nav-links">
+        <a href="index.html" class="active" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-i18n="nav.about">About Us</a>
+        <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+        <a href="tours.html" data-i18n="nav.tours">Tour List</a>
+        <a href="gallery.html" data-i18n="nav.gallery">Gallery</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
+      </div>
+      <div class="mobile-menu-controls">
+        <div class="lang-switcher">
+          <button class="lang-switcher-btn">
+            <span class="lang-flag">🇬🇧</span>
+            <span class="lang-text">EN</span>
+            <i class="fas fa-chevron-down text-xs"></i>
+          </button>
+          <div class="lang-switcher-dropdown">
+            <button class="lang-option" data-lang="en">🇬🇧 English</button>
+            <button class="lang-option" data-lang="id">🇮🇩 Bahasa</button>
+            <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
+          </div>
+        </div>
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&h=1080&fit=crop" alt="Travel hero" loading="eager" data-parallax="0.15">
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge" data-i18n="hero.badge">⭐ Trusted by 27,000+ Happy Travelers</div>
+      <h1 data-i18n="hero.title">Explore The World With Trimivi</h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Discover extraordinary destinations with our premium travel packages. Unforgettable experiences await you.</p>
+
+      <div class="hero-search">
+        <div class="search-field">
+          <i class="fas fa-map-marker-alt"></i>
+          <input type="text" data-i18n="hero.search_placeholder" placeholder="Where do you want to go?">
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fas fa-calendar-alt"></i>
+          <input type="text" class="datepicker" data-i18n="hero.search_date" placeholder="Select Date">
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fas fa-users"></i>
+          <select>
+            <option data-i18n="hero.search_guests">Guests</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option>
+          </select>
+        </div>
+        <button class="search-btn">
+          <i class="fas fa-search"></i>
+          <span data-i18n="hero.search_btn">Search</span>
+        </button>
+      </div>
+
+      <div class="hero-ctas">
+        <a href="tours.html" class="btn-primary" data-i18n="hero.cta_primary">Explore Tours</a>
+        <a href="#video-section" class="btn-outline border-white text-white hover:bg-white hover:text-navy" data-i18n="hero.cta_secondary">
+          <i class="fas fa-play"></i> Watch Video
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-floating-badges hidden lg:block">
+      <div class="badge" data-i18n="hero.badge_destinations">50+ Destinations</div>
+      <div class="badge" data-i18n="hero.badge_rating">4.8★ Rating</div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ==================== POPULAR DESTINATIONS ==================== -->
+  <section class="section-padding" id="destinations">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="destinations.label">Popular Destinations</span>
+        <h2 data-i18n="destinations.title">Explore Our Most Visited Travel Destinations</h2>
+        <p data-i18n="destinations.subtitle">Discover breathtaking places around the world that our travelers love the most.</p>
+      </div>
+
+      <div class="filter-tabs" data-target="#dest-grid" data-aos="fade-up">
+        <button class="active" data-filter="all" data-i18n="destinations.filter_all">All</button>
+        <button data-filter="Asia" data-i18n="destinations.filter_asia">Asia</button>
+        <button data-filter="Europe" data-i18n="destinations.filter_europe">Europe</button>
+        <button data-filter="America" data-i18n="destinations.filter_america">America</button>
+        <button data-filter="Oceania" data-i18n="destinations.filter_oceania">Oceania</button>
+      </div>
+
+      <div id="dest-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Destinations loaded dynamically -->
+      </div>
+
+      <div class="text-center mt-12" data-aos="fade-up">
+        <a href="destinations.html" class="btn-outline" data-i18n="destinations.view_all">View All Destinations</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TOUR PACKAGES ==================== -->
+  <section class="section-padding bg-primary-light" id="tours">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="tours.label">Tour Packages</span>
+        <h2 data-i18n="tours.title">Explore Our Most Popular Travel Packages</h2>
+        <p data-i18n="tours.subtitle">Handcrafted travel experiences designed to create memories that last a lifetime.</p>
+      </div>
+
+      <div id="tours-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Tours loaded dynamically -->
+      </div>
+
+      <div class="text-center mt-12" data-aos="fade-up">
+        <a href="tours.html" class="btn-primary" data-i18n="tours.view_all">View All Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATISTICS ==================== -->
+  <section class="stats-section section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 relative z-10">
+        <div class="stat-item" data-aos="fade-up">
+          <div class="stat-number" data-count="27000" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stats.travelers">Happy Travelers</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="stat-number" data-count="50" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stats.destinations">Top Destinations</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="stat-number" data-count="4.8" data-suffix="/5" data-decimals="1">0</div>
+          <div class="stat-label" data-i18n="stats.rating">Average Rating</div>
+        </div>
+        <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+          <div class="stat-number" data-count="30" data-suffix="+">0</div>
+          <div class="stat-label" data-i18n="stats.countries">Countries Covered</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section class="section-padding" id="features">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="features.label">Why Choose Us</span>
+        <h2 data-i18n="features.title">Why Travelers Choose Trimivi</h2>
+        <p data-i18n="features.subtitle">We provide exceptional service that makes every journey memorable.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon">🧭</div>
+          <h3 data-i18n="features.guide_title">Professional Tour Guide</h3>
+          <p data-i18n="features.guide_desc">Our experienced local guides bring destinations to life with authentic stories and insider knowledge.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon">✅</div>
+          <h3 data-i18n="features.certified_title">Certified Travel Agency</h3>
+          <p data-i18n="features.certified_desc">Fully licensed and certified travel agency with international quality standards and partnerships.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon">🕐</div>
+          <h3 data-i18n="features.support_title">24/7 Premium Support</h3>
+          <p data-i18n="features.support_desc">Round-the-clock customer support ensures you always have assistance whenever you need it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BOOKING CTA ==================== -->
+  <section class="section-padding booking-cta" id="booking">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <span class="section-label" data-i18n="booking.title">Start Your Trip Now!</span>
+          <h2 class="font-display text-3xl lg:text-4xl font-bold mt-4 mb-6" data-i18n="booking.title">Start Your Trip Now!</h2>
+          <p class="text-secondary mb-8" style="color:var(--text-secondary)">Fill in your details and our travel consultants will get back to you within 24 hours with a personalized travel plan.</p>
+          <div class="flex items-center gap-6">
+            <div class="text-center">
+              <div class="text-3xl font-bold text-primary">27K+</div>
+              <div class="text-sm" style="color:var(--text-secondary)">Travelers</div>
+            </div>
+            <div class="w-px h-12 bg-gray-200"></div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-primary">4.8★</div>
+              <div class="text-sm" style="color:var(--text-secondary)">Rating</div>
+            </div>
+            <div class="w-px h-12 bg-gray-200"></div>
+            <div class="text-center">
+              <div class="text-3xl font-bold text-primary">50+</div>
+              <div class="text-sm" style="color:var(--text-secondary)">Destinations</div>
+            </div>
+          </div>
+        </div>
+
+        <div data-aos="fade-left">
+          <form class="booking-form-card" id="home-booking-form">
+            <h3 data-i18n="booking.title">Start Your Trip Now!</h3>
+            <div class="form-group">
+              <label data-i18n="booking.full_name">Full Name</label>
+              <input type="text" name="name" data-i18n="booking.name_placeholder" placeholder="Enter your full name" required>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="form-group">
+                <label data-i18n="booking.phone">Your Phone</label>
+                <input type="tel" name="phone" data-i18n="booking.phone_placeholder" placeholder="+1 234 567 8900" required>
+              </div>
+              <div class="form-group">
+                <label data-i18n="booking.email">Your Email</label>
+                <input type="email" name="email" data-i18n="booking.email_placeholder" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label data-i18n="booking.guests">How many people</label>
+              <select name="guests">
+                <option value="" data-i18n="booking.guests_placeholder">Select number</option>
+                <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+              </select>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="form-group">
+                <label data-i18n="booking.checkin">Check-In</label>
+                <input type="text" name="checkin" class="datepicker" data-i18n="booking.checkin_placeholder" placeholder="Select date">
+              </div>
+              <div class="form-group">
+                <label data-i18n="booking.checkout">Check-Out</label>
+                <input type="text" name="checkout" class="datepicker" data-i18n="booking.checkout_placeholder" placeholder="Select date">
+              </div>
+            </div>
+            <button type="submit" class="submit-btn" data-i18n="booking.submit">Book Now</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIDEO / PARALLAX SECTION ==================== -->
+  <section class="video-section" id="video-section">
+    <div class="bg-img" style="background-image:url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1920&h=800&fit=crop')"></div>
+    <div class="content" data-aos="zoom-in">
+      <h2 data-i18n="video.title">The Journey of a Lifetime Begins With One Step</h2>
+      <p data-i18n="video.subtitle">Let us take you on an unforgettable adventure through the world's most beautiful destinations. Every trip is a story waiting to be told.</p>
+      <a href="tours.html" class="btn-outline border-white text-white hover:bg-white hover:text-navy inline-flex" data-i18n="video.cta">Discover More</a>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section-padding" id="testimonials">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="testimonials.label">Testimonials</span>
+        <h2 data-i18n="testimonials.title">What Our Travelers Say</h2>
+        <p data-i18n="testimonials.subtitle">Real stories from real travelers who experienced the Trimivi difference.</p>
+      </div>
+
+      <div class="swiper testimonial-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper" id="testimonial-slider">
+          <!-- Testimonials loaded dynamically -->
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY PREVIEW ==================== -->
+  <section class="section-padding bg-primary-light" id="gallery-preview">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="gallery.label">Our Gallery</span>
+        <h2 data-i18n="gallery.title">Explore Every Beautiful Destination</h2>
+        <p data-i18n="gallery.subtitle">A visual journey through the amazing places our travelers have explored.</p>
+      </div>
+
+      <div class="gallery-grid" id="gallery-preview-grid" data-aos="fade-up">
+        <!-- Gallery loaded dynamically -->
+      </div>
+
+      <div class="text-center mt-12" data-aos="fade-up">
+        <a href="gallery.html" class="btn-primary" data-i18n="gallery.view_all">View Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BLOG PREVIEW ==================== -->
+  <section class="section-padding" id="blog">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="blog.label">Travel Tips & News</span>
+        <h2 data-i18n="blog.title">Latest Travel Stories & Tips</h2>
+        <p data-i18n="blog.subtitle">Stay inspired with our latest travel guides, tips, and destination insights.</p>
+      </div>
+
+      <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Blog posts loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ SECTION ==================== -->
+  <section class="section-padding bg-primary-light" id="faq">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-5 gap-12">
+        <div class="lg:col-span-3" data-aos="fade-right">
+          <div class="section-header text-left mb-8">
+            <span class="section-label" data-i18n="faq.label">FAQ</span>
+            <h2 data-i18n="faq.title">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="faq-accordion" id="faq-accordion">
+            <!-- FAQ loaded dynamically -->
+          </div>
+        </div>
+
+        <div class="lg:col-span-2" data-aos="fade-left">
+          <div class="booking-form-card text-center" style="margin-top:80px">
+            <div class="w-16 h-16 bg-primary-light rounded-full flex items-center justify-center mx-auto mb-4">
+              <i class="fas fa-headset text-primary text-2xl"></i>
+            </div>
+            <h3 class="font-heading text-xl font-bold mb-3" data-i18n="faq.contact_title">Still Have Questions?</h3>
+            <p class="text-sm mb-6" style="color:var(--text-secondary)" data-i18n="faq.contact_desc">Don't hesitate to contact us. Our team is ready to help you plan your perfect trip.</p>
+            <a href="contact.html" class="btn-primary" data-i18n="faq.contact_btn">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="newsletter-section section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div class="max-w-xl" data-aos="fade-right">
+          <h2 data-i18n="newsletter.title">Crafting Unforgettable Moments, One Trip at a Time</h2>
+          <p class="mt-2" data-i18n="newsletter.subtitle">Subscribe to our newsletter for exclusive travel deals, tips, and destination inspiration.</p>
+        </div>
+        <form class="newsletter-form" data-aos="fade-left" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+          <input type="email" data-i18n="newsletter.placeholder" placeholder="Enter your email address" required>
+          <button type="submit" data-i18n="newsletter.button">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <!-- Brand -->
+        <div>
+          <div class="footer-brand">Trim<span>ivi</span> ✈</div>
+          <p class="footer-desc" data-i18n="footer.desc">Explore The World, Create Memories. Premium travel experiences crafted by Trimivi Tour and Travel.</p>
+          <div class="footer-contact-item"><i class="fas fa-envelope"></i> hello@trimivi.com</div>
+          <div class="footer-contact-item"><i class="fas fa-phone"></i> +62 812-3456-7890</div>
+          <div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 data-i18n="footer.quick_links">Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html" data-i18n="nav.about">About Us</a>
+            <a href="about.html#history" data-i18n="footer.our_history">Our History</a>
+            <a href="testimonials.html" data-i18n="footer.reviews">Reviews</a>
+            <a href="destinations.html" data-i18n="nav.destinations">Destinations</a>
+            <a href="contact.html#careers" data-i18n="footer.careers">Careers</a>
+            <a href="contact.html" data-i18n="nav.contact">Contact Us</a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 data-i18n="footer.services">Travel Services</h4>
+          <div class="footer-links">
+            <a href="tours.html" data-i18n="footer.tour_packages">Tour Packages</a>
+            <a href="booking.html" data-i18n="footer.flight_hotel">Flight & Hotel Deals</a>
+            <a href="booking.html" data-i18n="footer.insurance">Travel Insurance</a>
+            <a href="booking.html" data-i18n="footer.visa">Visa Assistance</a>
+            <a href="contact.html" data-i18n="footer.support">Customer Support</a>
+            <a href="booking.html" data-i18n="footer.online_booking">Online Booking</a>
+          </div>
+        </div>
+
+        <!-- Recent Posts -->
+        <div>
+          <h4 data-i18n="footer.recent_posts">Recent Posts</h4>
+          <div id="footer-posts">
+            <!-- Loaded dynamically -->
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">© 2025 Trimivi Tour and Travel. All rights reserved.</p>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="https://instagram.com/trimivi.travel" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== WHATSAPP POPUP ==================== -->
+  <button class="wa-fab" aria-label="Chat on WhatsApp">
+    <span class="pulse-ring"></span>
+    <i class="fab fa-whatsapp"></i>
+  </button>
+  <div class="wa-popup">
+    <div class="wa-header">
+      <h4>WhatsApp</h4>
+      <button class="wa-close">&times;</button>
+    </div>
+    <div class="wa-body">
+      <div class="wa-agent">
+        <div class="agent-avatar">💬</div>
+        <div>
+          <div class="agent-name" data-i18n="whatsapp_popup.agent_name">Trimivi Support</div>
+          <div class="agent-status" data-i18n="whatsapp_popup.online">Online</div>
+        </div>
+      </div>
+      <div class="wa-message" data-i18n="whatsapp_popup.greeting">Hello 👋<br>How can we help your trip today?</div>
+      <button class="wa-chat-btn" data-i18n="whatsapp_popup.button">Chat with Us</button>
+    </div>
+  </div>
+
+  <!-- ==================== INSTAGRAM POPUP ==================== -->
+  <button class="ig-fab" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </button>
+  <div class="ig-popup">
+    <div class="ig-header">
+      <h4>@trimivi.travel</h4>
+      <button class="ig-close">&times;</button>
+    </div>
+    <div class="ig-grid"></div>
+    <button class="ig-follow" data-i18n="instagram_popup.follow">Follow @trimivi.travel</button>
+  </div>
+
+  <!-- ==================== BACK TO TOP ==================== -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://cdn.jsdelivr.net/npm/countup.js@2.8.0/dist/countUp.umd.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script src="assets/js/booking.js"></script>
+
+  <!-- Dynamic Content Loader -->
+  <script>
+  document.addEventListener('DOMContentLoaded', async () => {
+    // Load Destinations
+    try {
+      const resp = await fetch('assets/data/destinations.json');
+      const data = await resp.json();
+      const grid = document.getElementById('dest-grid');
+      if (grid) {
+        const destinations = data.destinations.slice(0, 6);
+        grid.innerHTML = destinations.map((d, i) => `
+          <div class="destination-card" data-category="${d.region}">
+            <img src="${d.image}" alt="${d.name}, ${d.country}" loading="lazy">
+            <button class="heart-btn" aria-label="Like"><i class="far fa-heart"></i></button>
+            <div class="rating-badge"><i class="fas fa-star text-yellow-400"></i> ${d.rating}</div>
+            <div class="overlay">
+              <div class="dest-name">${d.name}</div>
+              <div class="dest-country">${d.country}</div>
+              <div class="dest-price" data-i18n="destinations.from">from</div> $${d.price}
+            </div>
+            <a href="destinations.html" class="explore-btn" data-i18n="destinations.explore">Explore</a>
+          </div>
+        `).join('');
+        // Re-init AOS for new elements
+        if (typeof AOS !== 'undefined') AOS.refreshHard();
+      }
+    } catch(e) { console.warn('Failed to load destinations:', e); }
+
+    // Load Tours
+    try {
+      const resp = await fetch('assets/data/tours.json');
+      const data = await resp.json();
+      const grid = document.getElementById('tours-grid');
+      if (grid) {
+        const tours = data.tours.slice(0, 6);
+        grid.innerHTML = tours.map((t, i) => `
+          <div class="tour-card">
+            <div class="tour-image">
+              <img src="${t.thumbnail}" alt="${t.title}" loading="lazy">
+              <div class="price-badge">$${t.price}</div>
+              <div class="person-label" data-i18n="tours.person">/person</div>
+            </div>
+            <div class="tour-body">
+              <div class="tour-title">${t.title}</div>
+              <div class="tour-meta">
+                <span><i class="fas fa-users"></i> ${t.min_group}-${t.max_group}</span>
+                <span><i class="fas fa-clock"></i> ${t.duration}</span>
+                <span><i class="fas fa-star text-yellow-400"></i> ${t.rating} (${t.reviews})</span>
+              </div>
+              <div class="tour-desc">${t.short_desc}</div>
+              <a href="tour-detail.html?id=${t.id}" class="tour-btn" data-i18n="tours.view_detail">View Tour Detail</a>
+            </div>
+          </div>
+        `).join('');
+        if (typeof AOS !== 'undefined') AOS.refreshHard();
+      }
+    } catch(e) { console.warn('Failed to load tours:', e); }
+
+    // Load Testimonials
+    try {
+      const resp = await fetch('assets/data/testimonials.json');
+      const data = await resp.json();
+      const slider = document.getElementById('testimonial-slider');
+      if (slider) {
+        slider.innerHTML = data.testimonials.map(t => `
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+              <div class="review-text">"${t.text}"</div>
+              <div class="reviewer">
+                <img src="${t.avatar}" alt="${t.name}" loading="lazy">
+                <div class="reviewer-info">
+                  <div class="name">${t.name}</div>
+                  <div class="country">${t.country}</div>
+                  <div class="stars">${'<i class="fas fa-star"></i>'.repeat(t.rating)}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `).join('');
+        // Init Swiper after content loads
+        if (typeof Swiper !== 'undefined') {
+          const swiperEl = document.querySelector('.testimonial-swiper');
+          if (swiperEl) {
+            new Swiper(swiperEl, {
+              slidesPerView: 1,
+              spaceBetween: 24,
+              loop: true,
+              autoplay: { delay: 5000, disableOnInteraction: false },
+              pagination: { el: swiperEl.querySelector('.swiper-pagination'), clickable: true },
+              navigation: { nextEl: swiperEl.querySelector('.swiper-button-next'), prevEl: swiperEl.querySelector('.swiper-button-prev') },
+              breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3 } }
+            });
+          }
+        }
+      }
+    } catch(e) { console.warn('Failed to load testimonials:', e); }
+
+    // Load Gallery Preview
+    try {
+      const resp = await fetch('assets/data/gallery.json');
+      const data = await resp.json();
+      const grid = document.getElementById('gallery-preview-grid');
+      if (grid) {
+        const items = data.items.slice(0, 8);
+        grid.innerHTML = items.map(item => `
+          <div class="gallery-item">
+            <a href="${item.image}" class="glightbox" data-gallery="preview-gallery">
+              <img src="${item.thumb}" alt="${item.title}" loading="lazy">
+              <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+        `).join('');
+        if (typeof GLightbox !== 'undefined') {
+          GLightbox({ selector: '.glightbox' });
+        }
+      }
+    } catch(e) { console.warn('Failed to load gallery:', e); }
+
+    // Load Blog Posts
+    try {
+      const resp = await fetch('assets/data/blog.json');
+      const data = await resp.json();
+      const grid = document.getElementById('blog-grid');
+      if (grid) {
+        const posts = data.posts.slice(0, 3);
+        grid.innerHTML = posts.map((p, i) => `
+          <div class="blog-card">
+            <div class="blog-image">
+              <img src="${p.image}" alt="${p.title}" loading="lazy">
+              <div class="date-badge">${new Date(p.date).toLocaleDateString('en-US', {day:'numeric', month:'short', year:'numeric'})}</div>
+              <div class="category-tag">${p.category}</div>
+            </div>
+            <div class="blog-body">
+              <div class="blog-title">${p.title}</div>
+              <div class="blog-excerpt">${p.excerpt}</div>
+              <a href="blog-detail.html?id=${p.id}" class="read-more" data-i18n="blog.read_more">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        `).join('');
+        if (typeof AOS !== 'undefined') AOS.refreshHard();
+      }
+
+      // Footer recent posts
+      const footerPosts = document.getElementById('footer-posts');
+      if (footerPosts) {
+        const recent = data.posts.slice(0, 2);
+        footerPosts.innerHTML = recent.map(p => `
+          <a href="blog-detail.html?id=${p.id}" class="recent-post">
+            <div class="post-date">${new Date(p.date).toLocaleDateString('en-US', {day:'numeric', month:'short'})}</div>
+            <div class="post-title">${p.title}</div>
+          </a>
+        `).join('');
+      }
+    } catch(e) { console.warn('Failed to load blog:', e); }
+
+    // Load FAQ
+    try {
+      const resp = await fetch('assets/data/faq.json');
+      const data = await resp.json();
+      const accordion = document.getElementById('faq-accordion');
+      if (accordion) {
+        const faqs = data.faq.slice(0, 5);
+        accordion.innerHTML = faqs.map((f, i) => `
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>${f.question}</span>
+              <i class="fas fa-chevron-down chevron"></i>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">${f.answer}</div>
+            </div>
+          </div>
+        `).join('');
+        // Re-init accordion
+        document.querySelectorAll('.faq-question').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const item = btn.closest('.faq-item');
+            const isActive = item.classList.contains('active');
+            item.parentElement.querySelectorAll('.faq-item').forEach(i => {
+              i.classList.remove('active');
+              const a = i.querySelector('.faq-answer');
+              if (a) a.style.maxHeight = null;
+            });
+            if (!isActive) {
+              item.classList.add('active');
+              const answer = item.querySelector('.faq-answer');
+              if (answer) answer.style.maxHeight = answer.scrollHeight + 'px';
+            }
+          });
+        });
+      }
+    } catch(e) { console.warn('Failed to load FAQ:', e); }
+  });
+  </script>
+</body>
+</html>

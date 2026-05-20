@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post — Trimivi Tour & Travel</title>
+  <meta name="description" content="Read this travel article from Trimivi Tour and Travel blog.">
+  <link rel="canonical" href="https://trimivi.vercel.app/blog-detail.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:{DEFAULT:'#FF7A30',dark:'#E56520',light:'#FFF0E6'},navy:{DEFAULT:'#0F172A',light:'#1E293B'}},fontFamily:{display:['Playfair Display','serif'],heading:['Poppins','sans-serif'],body:['Inter','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/mobile.css" media="screen">
+  <style>
+    .article-body h3 { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 1.25rem; margin-top: 2rem; margin-bottom: 0.75rem; color: var(--text-primary); }
+    .article-body p { margin-bottom: 1rem; line-height: 1.8; color: var(--text-secondary); }
+  </style>
+</head>
+<body class="font-body">
+  <div id="page-loader"><div class="loader-spinner"></div></div>
+
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="logo"><span class="logo-icon">✈️</span><span>Trim<span class="logo-accent">ivi</span></span></a><div class="nav-links font-heading"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html" class="active">Blog</a><a href="contact.html">Contact</a></div><div class="nav-right"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle"><i class="fas fa-moon"></i></button><button class="hamburger"><span></span><span></span><span></span></button></div></div></nav>
+
+  <div class="pt-28 pb-16">
+    <div class="max-w-4xl mx-auto px-6">
+      <div id="blog-detail-content">
+        <div class="text-center py-20"><div class="loader-spinner mx-auto"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer"><div class="max-w-7xl mx-auto px-6"><div class="footer-bottom"><p>© 2025 Trimivi Tour and Travel. All rights reserved.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div></div></footer>
+
+  <button class="wa-fab"><span class="pulse-ring"></span><i class="fab fa-whatsapp"></i></button><div class="wa-popup"><div class="wa-header"><h4>WhatsApp</h4><button class="wa-close">&times;</button></div><div class="wa-body"><div class="wa-agent"><div class="agent-avatar">💬</div><div><div class="agent-name">Trimivi Support</div><div class="agent-status">Online</div></div></div><div class="wa-message">Hello 👋</div><button class="wa-chat-btn">Chat with Us</button></div></div>
+  <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', async () => {
+    const params = new URLSearchParams(window.location.search);
+    const postId = parseInt(params.get('id')) || 1;
+
+    try {
+      const resp = await fetch('assets/data/blog.json');
+      const data = await resp.json();
+      const post = data.posts.find(p => p.id === postId) || data.posts[0];
+
+      document.title = `${post.title} — Trimivi Blog`;
+
+      document.getElementById('blog-detail-content').innerHTML = `
+        <div class="mb-6" style="color:var(--text-secondary)">
+          <a href="blog.html" class="hover:text-primary"><i class="fas fa-arrow-left mr-2"></i>Back to Blog</a>
+        </div>
+
+        <div class="mb-4">
+          <span class="px-3 py-1 text-xs font-semibold rounded-full" style="background:var(--primary-light);color:var(--primary)">${post.category}</span>
+        </div>
+
+        <h1 class="font-display text-3xl lg:text-4xl font-bold mb-4">${post.title}</h1>
+
+        <div class="flex items-center gap-4 mb-8 text-sm" style="color:var(--text-secondary)">
+          <span><i class="far fa-calendar mr-1"></i> ${new Date(post.date).toLocaleDateString('en-US',{day:'numeric',month:'long',year:'numeric'})}</span>
+          <span><i class="far fa-user mr-1"></i> ${post.author}</span>
+          <span><i class="far fa-clock mr-1"></i> ${post.read_time} min read</span>
+        </div>
+
+        <img src="${post.image}" alt="${post.title}" class="w-full h-64 lg:h-96 object-cover rounded-2xl mb-8" loading="lazy">
+
+        <div class="article-body">${post.content}</div>
+
+        <div class="flex flex-wrap gap-2 mt-8 pt-8" style="border-top:1px solid var(--border)">
+          <span class="text-sm font-semibold mr-2" style="color:var(--text-secondary)">Tags:</span>
+          ${post.tags.map(t=>`<span class="px-3 py-1 text-xs font-medium rounded-full" style="background:var(--primary-light);color:var(--primary)">${t}</span>`).join('')}
+        </div>
+
+        <div class="flex items-center gap-4 mt-6" style="border-top:1px solid var(--border);padding-top:24px">
+          <span class="text-sm font-semibold" style="color:var(--text-secondary)">Share:</span>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary hover:text-white transition-all" style="background:var(--bg);color:var(--text-secondary)"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary hover:text-white transition-all" style="background:var(--bg);color:var(--text-secondary)"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-primary hover:text-white transition-all" style="background:var(--bg);color:var(--text-secondary)"><i class="fab fa-whatsapp"></i></a>
+        </div>
+
+        <!-- Related Posts -->
+        <div class="mt-16">
+          <h3 class="font-heading text-2xl font-bold mb-6">Related Posts</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            ${data.posts.filter(p=>p.id!==post.id).slice(0,3).map(p=>`
+              <a href="blog-detail.html?id=${p.id}" class="card overflow-hidden">
+                <img src="${p.image}" alt="${p.title}" class="h-40 w-full object-cover">
+                <div class="p-4">
+                  <h4 class="font-heading font-bold text-sm mb-2">${p.title}</h4>
+                  <span class="text-xs" style="color:var(--text-secondary)">${new Date(p.date).toLocaleDateString('en-US',{day:'numeric',month:'short'})}</span>
+                </div>
+              </a>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    } catch(e){ console.warn(e); }
+  });
+  </script>
+</body>
+</html>

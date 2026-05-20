@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Trip — Trimivi Tour & Travel</title>
+  <meta name="description" content="Book your dream vacation with Trimivi Tour and Travel. Select from our premium tour packages.">
+  <link rel="canonical" href="https://trimivi.vercel.app/booking.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:{DEFAULT:'#FF7A30',dark:'#E56520',light:'#FFF0E6'},navy:{DEFAULT:'#0F172A',light:'#1E293B'}},fontFamily:{display:['Playfair Display','serif'],heading:['Poppins','sans-serif'],body:['Inter','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/mobile.css" media="screen">
+</head>
+<body class="font-body">
+  <div id="page-loader"><div class="loader-spinner"></div></div>
+
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="logo"><span class="logo-icon">✈️</span><span>Trim<span class="logo-accent">ivi</span></span></a><div class="nav-links font-heading"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div><div class="nav-right"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle"><i class="fas fa-moon"></i></button><button class="hamburger"><span></span><span></span><span></span></button></div></div></nav>
+  <div class="mobile-menu"><div class="mobile-menu-inner"><div class="mobile-nav-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div><div class="mobile-menu-controls"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></div></div></div>
+
+  <section class="page-header">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&h=600&fit=crop" alt="Booking"></div>
+    <div class="content">
+      <h1>Book Your Trip</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="separator">/</span><span>Booking</span></div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="grid lg:grid-cols-3 gap-8">
+        <div class="lg:col-span-2" data-aos="fade-right">
+          <form class="booking-form-card" id="booking-form">
+            <h3 class="font-heading text-2xl font-bold mb-6">Complete Your Booking</h3>
+
+            <div class="form-group">
+              <label>Select Tour Package</label>
+              <select id="tour-select" name="tour" required>
+                <option value="">Choose a tour...</option>
+              </select>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="full-name" name="name" placeholder="Enter your full name" required>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900" required>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label>Number of Guests</label>
+                <input type="number" id="guests-count" name="guests" min="1" max="20" value="1" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Travel Date</label>
+              <input type="text" id="travel-date" name="date" class="datepicker" placeholder="Select date" required>
+            </div>
+
+            <div class="form-group">
+              <label>Special Requests</label>
+              <textarea id="special-requests" name="requests" rows="4" placeholder="Any dietary requirements, accessibility needs, or special requests..."></textarea>
+            </div>
+
+            <div class="flex items-start gap-3 mb-4">
+              <input type="checkbox" id="agree-terms" required class="mt-1">
+              <label for="agree-terms" class="text-sm" style="color:var(--text-secondary)">I agree to the <a href="terms.html" class="text-primary font-semibold">Terms & Conditions</a> and <a href="privacy-policy.html" class="text-primary font-semibold">Privacy Policy</a></label>
+            </div>
+
+            <button type="submit" class="submit-btn flex items-center justify-center gap-2">
+              <i class="fab fa-whatsapp"></i> Confirm Booking
+            </button>
+          </form>
+        </div>
+
+        <!-- Price Summary -->
+        <div data-aos="fade-left">
+          <div class="booking-form-card sticky top-24">
+            <h4 class="font-heading font-bold text-lg mb-6">Price Summary</h4>
+            <div class="space-y-4 mb-6" style="color:var(--text-secondary)">
+              <div class="flex justify-between">
+                <span>Base Price</span>
+                <span class="font-semibold summary-base-price" style="color:var(--text-primary)">$0</span>
+              </div>
+              <div class="flex justify-between text-sm">
+                <span>per person</span>
+                <span>× <span id="summary-guests">1</span> guests</span>
+              </div>
+              <hr style="border-color:var(--border)">
+              <div class="flex justify-between text-lg font-bold">
+                <span style="color:var(--text-primary)">Total</span>
+                <span class="text-primary summary-total">$0</span>
+              </div>
+            </div>
+            <div class="p-4 rounded-xl text-sm" style="background:var(--primary-light);color:var(--primary)">
+              <i class="fas fa-info-circle mr-1"></i> Final price will be confirmed by our team via WhatsApp.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="max-w-7xl mx-auto px-6"><div class="footer-bottom"><p>© 2025 Trimivi Tour and Travel. All rights reserved.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div></div></div></footer>
+
+  <button class="wa-fab"><span class="pulse-ring"></span><i class="fab fa-whatsapp"></i></button><div class="wa-popup"><div class="wa-header"><h4>WhatsApp</h4><button class="wa-close">&times;</button></div><div class="wa-body"><div class="wa-agent"><div class="agent-avatar">💬</div><div><div class="agent-name">Trimivi Support</div><div class="agent-status">Online</div></div></div><div class="wa-message">Hello 👋</div><button class="wa-chat-btn">Chat with Us</button></div></div>
+  <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script src="assets/js/booking.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const guestsInput = document.getElementById('guests-count');
+    const summaryGuests = document.getElementById('summary-guests');
+    if (guestsInput && summaryGuests) {
+      guestsInput.addEventListener('input', () => { summaryGuests.textContent = guestsInput.value || 1; });
+    }
+  });
+  </script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations — Trimivi Tour & Travel</title>
+  <meta name="description" content="Explore 50+ breathtaking destinations worldwide with Trimivi Tour and Travel. From tropical beaches to mountain adventures.">
+  <link rel="canonical" href="https://trimivi.vercel.app/destinations.html">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{primary:{DEFAULT:'#FF7A30',dark:'#E56520',light:'#FFF0E6'},navy:{DEFAULT:'#0F172A',light:'#1E293B'}},fontFamily:{display:['Playfair Display','serif'],heading:['Poppins','sans-serif'],body:['Inter','sans-serif']}}}}</script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css"><link rel="stylesheet" href="assets/css/mobile.css" media="screen">
+</head>
+<body class="font-body">
+  <div id="page-loader"><div class="loader-spinner"></div></div>
+
+  <nav class="navbar"><div class="nav-container"><a href="index.html" class="logo"><span class="logo-icon">✈️</span><span>Trim<span class="logo-accent">ivi</span></span></a><div class="nav-links font-heading"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html" class="active">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div><div class="nav-right"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle"><i class="fas fa-moon"></i></button><button class="hamburger"><span></span><span></span><span></span></button></div></div></nav>
+  <div class="mobile-menu"><div class="mobile-menu-inner"><div class="mobile-nav-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html" class="active">Destinations</a><a href="tours.html">Tour List</a><a href="gallery.html">Gallery</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a></div><div class="mobile-menu-controls"><div class="lang-switcher"><button class="lang-switcher-btn"><span class="lang-flag">🇬🇧</span><span class="lang-text">EN</span><i class="fas fa-chevron-down text-xs"></i></button><div class="lang-switcher-dropdown"><button class="lang-option" data-lang="en">🇬🇧 English</button><button class="lang-option" data-lang="id">🇮🇩 Bahasa</button><button class="lang-option" data-lang="zh">🇨🇳 中文</button></div></div><button class="theme-toggle" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></div></div></div>
+
+  <section class="page-header">
+    <div class="bg"><img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=1920&h=600&fit=crop" alt="Destinations"></div>
+    <div class="content">
+      <h1 data-i18n="pages.destinations_title">Our Destinations</h1>
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="separator">/</span><span>Destinations</span></div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-label" data-i18n="destinations.label">Popular Destinations</span>
+        <h2 data-i18n="destinations.title">Explore Our Most Visited Travel Destinations</h2>
+        <p data-i18n="destinations.subtitle">Discover breathtaking places around the world.</p>
+      </div>
+
+      <div class="filter-tabs" data-target="#all-dest-grid" data-aos="fade-up">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="Asia">Asia</button>
+        <button data-filter="Europe">Europe</button>
+        <button data-filter="America">America</button>
+        <button data-filter="Oceania">Oceania</button>
+        <button data-filter="Africa">Africa</button>
+      </div>
+
+      <div id="all-dest-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section section-padding">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+        <div><h2 data-i18n="newsletter.title">Crafting Unforgettable Moments, One Trip at a Time</h2></div>
+        <form class="newsletter-form" onsubmit="event.preventDefault();alert('Thank you!');"><input type="email" placeholder="Enter your email" required><button type="submit" data-i18n="newsletter.button">Sign Up</button></form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer"><div class="max-w-7xl mx-auto px-6"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12"><div><div class="footer-brand">Trim<span>ivi</span> ✈</div><p class="footer-desc">Explore The World, Create Memories.</p><div class="footer-contact-item"><i class="fas fa-envelope"></i> hello@trimivi.com</div><div class="footer-contact-item"><i class="fas fa-phone"></i> +62 812-3456-7890</div></div><div><h4>Quick Links</h4><div class="footer-links"><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></div></div><div><h4>Services</h4><div class="footer-links"><a href="tours.html">Tour Packages</a><a href="booking.html">Online Booking</a><a href="contact.html">Support</a></div></div><div><h4>Recent Posts</h4><div id="footer-posts"></div></div></div><div class="footer-bottom"><p>© 2025 Trimivi Tour and Travel. All rights reserved.</p><div class="social-links"><a href="#"><i class="fab fa-facebook-f"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-youtube"></i></a></div></div></div></footer>
+
+  <button class="wa-fab"><span class="pulse-ring"></span><i class="fab fa-whatsapp"></i></button><div class="wa-popup"><div class="wa-header"><h4>WhatsApp</h4><button class="wa-close">&times;</button></div><div class="wa-body"><div class="wa-agent"><div class="agent-avatar">💬</div><div><div class="agent-name">Trimivi Support</div><div class="agent-status">Online</div></div></div><div class="wa-message">Hello 👋<br>How can we help?</div><button class="wa-chat-btn">Chat with Us</button></div></div>
+  <button class="ig-fab"><i class="fab fa-instagram"></i></button><div class="ig-popup"><div class="ig-header"><h4>@trimivi.travel</h4><button class="ig-close">&times;</button></div><div class="ig-grid"></div><button class="ig-follow">Follow @trimivi.travel</button></div>
+  <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/popup.js"></script>
+  <script>
+  document.addEventListener('DOMContentLoaded', async () => {
+    try {
+      const resp = await fetch('assets/data/destinations.json');
+      const data = await resp.json();
+      const grid = document.getElementById('all-dest-grid');
+      if (grid) {
+        grid.innerHTML = data.destinations.map((d,i) => `
+          <div class="destination-card" data-category="${d.region}">
+            <img src="${d.image}" alt="${d.name}, ${d.country}" loading="lazy">
+            <button class="heart-btn"><i class="far fa-heart"></i></button>
+            <div class="rating-badge"><i class="fas fa-star text-yellow-400"></i> ${d.rating}</div>
+            <div class="overlay">
+              <div class="dest-name">${d.name}</div>
+              <div class="dest-country">${d.country}</div>
+              <div style="color:var(--primary);font-weight:700;margin-top:8px">from $${d.price}</div>
+            </div>
+            <a href="tours.html" class="explore-btn">Explore</a>
+          </div>
+        `).join('');
+        if(typeof AOS!=='undefined') AOS.refreshHard();
+      }
+    } catch(e){ console.warn(e); }
+  });
+  </script>
+</body>
+</html>
